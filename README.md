@@ -1,6 +1,6 @@
 # Serve Qwen3.8-27B-FP8 on two Intel Arc Pro B70 GPUs
 
-**English** | [繁體中文](README.zh-TW.md)
+**English** | [繁體中文](README.zh-TW.md) | [简体中文](README.zh-CN.md)
 
 Use Intel LLM Scaler and vLLM on Ubuntu 24.04 to serve one model across two B70 GPUs with tensor parallelism (TP=2) and an OpenAI-compatible API.
 

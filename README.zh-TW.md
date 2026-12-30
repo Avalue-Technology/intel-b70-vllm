@@ -1,6 +1,6 @@
 # 雙張 Intel Arc Pro B70 部署 Qwen3.8-27B-FP8
 
-[English](README.md) | **繁體中文**
+[English](README.md) | **繁體中文** | [简体中文](README.zh-CN.md)
 
 在 Ubuntu 24.04 使用 Intel LLM Scaler 和 vLLM，透過張量平行（TP=2）讓兩張 B70 共同執行一個模型，提供 OpenAI 相容 API。
 
